@@ -75,4 +75,4 @@ The code is split in three: `crates/core` is the Rust core with every rule, calc
 
 ## License
 
-[GNU General Public License v3.0](LICENSE). The fonts Inter, Space Grotesk and JetBrains Mono are under the SIL Open Font License 1.1.
+Copyright (C) 2026 Psychotoxical. PsyBil is licensed under the [GNU General Public License v3.0](LICENSE) or later; forks must keep [NOTICE.md](NOTICE.md) and credit the original project. The fonts Inter, Space Grotesk and JetBrains Mono are under the SIL Open Font License 1.1.
