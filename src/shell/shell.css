@@ -34,8 +34,8 @@
 .wordmark {
   display: block;
   width: 120px;
-  aspect-ratio: 712.3 / 192;
-  background: var(--accent);
+  aspect-ratio: 1720.162 / 459.596;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
   -webkit-mask: var(--wordmark) left center / contain no-repeat;
   mask: var(--wordmark) left center / contain no-repeat;
 }
@@ -345,7 +345,7 @@
 }
 
 .step.current .step-mark {
-  background: var(--accent);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
   color: var(--accent-text);
 }
 

@@ -97,6 +97,6 @@ describe("Sidebar", () => {
   it("wordmark_mask_points_at_the_bundled_svg", () => {
     render(<App />);
     const mark = screen.getByRole("img", { name: "PsyBil" });
-    expect(mark.style.getPropertyValue("--wordmark")).toMatch(/^url\(".*wordmark-psybil\.svg"\)$/);
+    expect(mark.style.getPropertyValue("--wordmark")).toMatch(/^url\(".*\/wordmark\.svg"\)$/);
   });
 });

@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { type CSSProperties, useEffect, useId, useState } from "react";
 import { useTranslation } from "react-i18next";
-import wordmarkUrl from "../assets/wordmark-psybil.svg";
+import wordmarkUrl from "../assets/wordmark.svg";
 import type { Business } from "../ipc/bindings/Business";
 import { listBusinesses } from "../ipc/masterdata";
 import { currentSettings, useSettings } from "../store/settings";
