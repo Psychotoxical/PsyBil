@@ -7,6 +7,7 @@ Every version has its own section. The section of a version becomes the text of 
 ### Added
 
 - New app icon.
+- New wordmark in the sidebar, in the accent gradient.
 - A NOTICE.md asks forks and redistributions to keep the copyright and credit the original project (GPLv3 section 7(b)); the README points to it.
 - Invoices for one or more businesses, each with its own brands (logo, colour, PDF template) and gap-free numbers per year.
 - A guided assistant for new invoices with the real PDF growing beside it, and a check of the required details before issuing.
