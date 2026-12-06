@@ -11,7 +11,7 @@
   --bg-button: #313244;
   --bg-hover: #45475a;
   --border: #45475a;
-  --border-field: #585b70;
+  --border-field: #7f849c; /* overlay1, 3:1 on every surface (WCAG 1.4.11) */
   --row-alt: #232334;
   --text: #cdd6f4;
   --text-secondary: #a6adc8;
@@ -41,7 +41,7 @@
   --bg-button: #ccd0da;
   --bg-hover: #bcc0cc;
   --border: #bcc0cc;
-  --border-field: #acb0be;
+  --border-field: #6c6f85; /* subtext0: overlay1 reaches only 2.3:1 on the field */
   --row-alt: #e9ecf1;
   --text: #4c4f69;
   --text-secondary: #5c5f77;
